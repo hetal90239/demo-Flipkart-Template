@@ -1,0 +1,1165 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0 shrink-to-fit=no">
+    <link rel="stylesheet" href="css/bootstrap.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="product.css">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+    <title>product</title>
+</head>
+<script>
+    $(function () {
+
+        function setPlaceholder() {
+            const $input = $('.fk-input');
+
+            if ($(window).width() <= 767) {
+                $input.attr('placeholder', $input.data('mobile'));
+            } else {
+                $input.attr('placeholder', $input.data('desktop'));
+            }
+        }
+
+        setPlaceholder();
+        $(window).on('resize', setPlaceholder);
+    });
+
+</script>
+
+<body>
+    <div class="header-wrapper">
+        <div id="header">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-12">
+
+                        <nav class="navbar navbar-expand-lg navbar-light "
+                            style="--sm-max-width: 480px; --md-max-width: 996px; --lg-max-width: 1600px;">
+                            <div class="nav-top">
+                                <div class="order-1 order-lg-1  header-left">
+                                    <button class="navbar-toggler" data-bs-toggle="offcanvas" data-bs-target>
+                                        <span class="navbar-toggler-icon"></span>
+                                    </button>
+                                    <a href="" class="navbar-brand">
+                                        <img src="images/flipkart.png" alt="" width="auto" height="40">
+                                    </a>
+
+
+                                </div>
+
+
+                                <div class=" order-2 order-lg-3 xbc">
+
+
+
+                                    <ul class="navbar-nav  ms-auto align-items-center gap-4 xyza"
+                                        style="box-sizing:border-box;">
+                                        <div class="aa2">
+                                            <a href="" class="nav-link" title="">
+                                                <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIj4KICA8ZyBjbGlwLXBhdGg9InVybCgjY2xpcDBfMTE1NzBfODc5OTgpIj4KICAgIDxwYXRoIGQ9Ik0xOCAyMC4yNVYzLjc1QzE4IDIuOTIxNTcgMTcuMzI4NCAyLjI1IDE2LjUgMi4yNUw3LjUgMi4yNUM2LjY3MTU3IDIuMjUgNiAyLjkyMTU3IDYgMy43NUw2IDIwLjI1QzYgMjEuMDc4NCA2LjY3MTU3IDIxLjc1IDcuNSAyMS43NUgxNi41QzE3LjMyODQgMjEuNzUgMTggMjEuMDc4NCAxOCAyMC4yNVoiIHN0cm9rZT0iYmxhY2siIHN0cm9rZS13aWR0aD0iMS40IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz4KICAgIDxwYXRoIGQ9Ik0xMiAxMC4xMDU1TDEyIDE3LjYwNTUiIHN0cm9rZT0iYmxhY2siIHN0cm9rZS13aWR0aD0iMS40IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz4KICAgIDxwYXRoIGQ9Ik05Ljc1IDE1LjM1NTVMMTIgMTcuNjA1NUwxNC4yNSAxNS4zNTU1IiBzdHJva2U9ImJsYWNrIiBzdHJva2Utd2lkdGg9IjEuNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+CiAgICA8cGF0aCBkPSJNMTAuNSA0LjVIMTMuNSIgc3Ryb2tlPSJibGFjayIgc3Ryb2tlLXdpZHRoPSIxLjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgogIDwvZz4KICA8ZGVmcz4KICAgIDxjbGlwUGF0aCBpZD0iY2xpcDBfMTE1NzBfODc5OTgiPgogICAgICA8cmVjdCB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIGZpbGw9IndoaXRlIi8+CiAgICA8L2NsaXBQYXRoPgogIDwvZGVmcz4KPC9zdmc+Cg=="
+                                                    alt="" height="24">
+                                            </a>
+                                        </div>
+
+                                        <li class="nav-item dropdown profile-wrap" style="cursor: pointer;">
+                                            <div class="profile-btn d-flex align-items-center">
+                                                <a href="login.html" class="nav-link d-flex align-items-center gap-1">
+                                                    <span class="login-text">Login</span>
+                                                </a>
+
+
+                                                <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown"
+                                                    data-bs-display="static"></a>
+                                            </div>
+                                            <div class="dropdown-menu login-menu " style="width:280px;">
+                                                <div class="login-header xyzc">
+                                                    <span class="new-user">New customer?</span>
+                                                    <a href="#" class="signup-link">Sign Up</a>
+                                                </div>
+                                                <div class="dropdown-divider"></div>
+                                                <a class="dropdown-item" href="#"> <i class="bi bi-person"></i> My
+                                                    Profile</a>
+                                                <a class="dropdown-item" href=""><i class="bi bi-box"></i> Order</a>
+                                                <a class="dropdown-item" href=""><i class="bi bi-heart"></i>
+                                                    Wishlist</a>
+                                            </div>
+                                        </li>
+
+
+
+                                        <li class="nav-item   xyzb">
+                                            <img src="images/cart.svg" alt="" height="24">
+                                            <a href="" class="nav-link me-2" title="cart">Cart</a>
+                                        </li>
+
+                                        <li class="nav-item  xyzb hhb">
+                                            <img src="images/saller.svg" alt="" height="24">
+                                            <a href="Become-a-seller.html" class="nav-link"
+                                                title="Become A Seller">Become a Seller</a>
+
+                                        </li>
+
+                                        <li class="nav-item  xyzb hhb">
+                                            <img src="https://static-assets-web.flixcart.com/batman-returns/batman-returns/p/images/header_3verticalDots-c2bef0.svg"
+                                                alt="" height="24">
+                                            <a href="" class="nav-link" title="Become A Seller"></a>
+                                        </li>
+
+
+                                    </ul>
+
+                                </div>
+                            </div>
+                            <div class="order-3 order-lg-2 ybc ">
+                                <form class="fk-search col-sm-12  fyxz ">
+                                    <input class="form-control fk-input" type="search"
+                                        placeholder="Search for Products, Brands and More"
+                                        data-mobile="Search products."
+                                        data-desktop="Search for Products, Brands and More" class="col-lg">
+                                </form>
+                            </div>
+                        </nav>
+                    </div>
+                </div>
+
+            </div>
+
+
+        </div>
+    </div>
+    <style>
+        .header-body {
+            display: flext;
+            flex-direction: column;
+
+        }
+
+        .custom-card {
+            width: 280px;
+            height: 360px;
+            background-color: #e2e2e2;
+            margin-top: 0;
+
+        }
+
+        .template {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            margin-top: 0;
+            gap: 2px;
+            align-items: center;
+
+
+
+        }
+
+        .card-body {
+            background-color: #f0f0f0;
+        }
+    </style>
+    <div class="header-body">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 col-md-6 template">
+                    <div class=" card custom-card mt-2">
+
+
+                        <div class="image-box">
+                            <img src="images/w7.png" alt="" class="card-img mt-5" width="150px" height="225px">
+                        </div>
+
+
+
+
+                    </div>
+                    <div class="card custom-card mt-2 ">
+                        <div class="image-box">
+                            <img src="images/w2.webp" alt="" class="card-img mt-5" width="150px" height="225px">
+                        </div>
+
+
+                    </div>
+
+                    <div class="  card custom-card">
+                        <img src="images/w3.webp" alt="" class="card-img mt-5" width="150px" height="225px">
+
+
+
+                    </div>
+                    <div class="  card custom-card">
+                        <img src="images/w4.webp" alt="" class="card-img mt-5" width="150px" height="225px">
+
+
+
+                    </div>
+                    <div class=" card custom-card">
+                        <img src="images/w4.webp" alt="" class="card-img mt-5" width="150px" height="225px">
+
+
+
+                    </div>
+                </div>
+
+
+                <div class="col-12 col-md-6 ">
+                    <div class="header-body3">
+                        <div id="header-body1">
+
+
+
+                            <div class="carousel slide p-2 carousel" id="mycarousel" data-bs-ride="carousel"
+                                data-bs-interval="2000">
+
+                                <div class="carousel-inner">
+                                    <div class="carousel-item  active">
+                                        <div class="d-flex align-items-center">
+                                            <div class="img-background">
+                                                <img src="images/w9.webp" alt="" class="">
+
+
+                                                <div class=" ms-3">
+                                                    <p class="mb-0">Lorem ipsum dolor sit, amet consectetur adipisicing
+                                                        elit. Assumenda, impedit.
+                                                    </p>
+                                                </div>
+                                            </div>
+                                        </div>
+
+                                    </div>
+                                    <div class="carousel-item" style="min-height:150px;">
+                                        <div class="d-flex align-items-center">
+                                            <div class="img-background">
+                                                <img src="images/w9.webp" alt="" class="">
+
+
+                                                <div class=" ms-3">
+                                                    <p class="mb-0">Lorem ipsum, dolor sit amet consectetur adipisicing
+                                                        elit. Consequatur, unde..
+                                                    </p>
+                                                </div>
+                                            </div>
+                                        </div>
+
+                                    </div>
+                                    <div class="carousel-item" style="min-height:150px;">
+                                        <div class="d-flex align-items-center">
+                                            <div class="img-background">
+                                                <img src="images/w9.webp" alt="" class="">
+
+
+                                                <div class=" ms-3">
+                                                    <p class="mb-0">Lorem, ipsum dolor sit amet consectetur adipisicing
+                                                        elit. Iure, dolorem?
+                                                    </p>
+                                                </div>
+                                            </div>
+                                        </div>
+
+                                    </div>
+                                </div>
+
+
+
+                            </div>
+
+                        </div>
+
+                        <div>
+                            <h4><span class="select">Selected Stap Color:</span>
+                                <span class="elite">Elite Rose Gold</span>
+                            </h4>
+                        </div>
+
+                        <div id="header-body2">
+
+                            <div class=" col-auto card custom-card1">
+
+
+                                <div class="image-box1">
+                                    <img src="images/w7.png" alt="" class="card-img mt-1" height="45" width="45">
+                                </div>
+                            </div>
+
+                            <div class=" col-auto card custom-card1">
+
+
+                                <div class="image-box1">
+                                    <img src="images/w7.png" alt="" class="card-img mt-1" height="45" width="45">
+                                </div>
+                            </div>
+                            <div class=" col-auto card custom-card1">
+
+
+                                <div class="image-box1">
+                                    <img src="images/w7.png" alt="" class="card-img mt-1" height="45" width="45">
+                                </div>
+                            </div>
+                            <div class=" col-auto card custom-card1">
+
+
+                                <div class="image-box1">
+                                    <img src="images/w7.png" alt="" class="card-img mt-1" height="45" width="45">
+                                </div>
+                            </div>
+                            <div class=" col-auto card custom-card1">
+
+
+                                <div class="image-box1">
+                                    <img src="images/w7.png" alt="" class="card-img mt-1" height="45" width="45">
+                                </div>
+                            </div>
+                            <div class=" col-auto card custom-card1">
+
+
+                                <div class="image-box1">
+                                    <img src="images/w7.png" alt="" class="card-img mt-1" height="45" width="45">
+                                </div>
+                            </div>
+                            <div class=" col-auto card custom-card1">
+
+
+                                <div class="image-box1">
+                                    <img src="images/w7.png" alt="" class="card-img mt-1" height="45" width="45">
+                                </div>
+                            </div>
+                            <div class=" col-auto card custom-card1">
+
+
+                                <div class="image-box1">
+                                    <img src="images/w7.png" alt="" class="card-img mt-1" height="45" width="45">
+                                </div>
+                            </div>
+                            <div class=" col-auto card custom-card1">
+
+
+                                <div class="image-box1">
+                                    <img src="images/w7.png" alt="" class="card-img mt-1" height="45" width="45">
+                                </div>
+                            </div>
+                            <div class=" col-auto card custom-card1">
+
+
+                                <div class="image-box1">
+                                    <img src="images/w7.png" alt="" class="card-img mt-1" height="45" width="45">
+                                </div>
+                            </div>
+                            <div class=" col-auto card custom-card1">
+
+
+                                <div class="image-box1">
+                                    <img src="images/w7.png" alt="" class="card-img mt-1" height="45" width="45">
+                                </div>
+                            </div>
+                            <div class=" col-auto card custom-card1">
+
+
+                                <div class="image-box1">
+                                    <img src="images/w7.png" alt="" class="card-img mt-1" height="45" width="45">
+                                </div>
+                            </div>
+                            <div class=" col-auto card custom-card1">
+
+
+                                <div class="image-box1">
+                                    <img src="images/w7.png" alt="" class="card-img mt-1" height="45" width="45">
+                                </div>
+                            </div>
+                            <div class=" col-auto card custom-card1">
+
+
+                                <div class="image-box1">
+                                    <img src="images/w7.png" alt="" class="card-img mt-1" height="45" width="45">
+                                </div>
+                            </div>
+                            <div class=" col-auto card custom-card1">
+
+
+                                <div class="image-box1">
+                                    <img src="images/w7.png" alt="" class="card-img mt-1" height="45" width="45">
+                                </div>
+                            </div>
+                            <div class=" col-auto card custom-card1">
+
+
+                                <div class="image-box1">
+                                    <img src="images/w7.png" alt="" class="card-img mt-1" height="45" width="45">
+                                </div>
+                            </div>
+                            <div class=" col-auto card custom-card1">
+
+
+                                <div class="image-box1">
+                                    <img src="images/w7.png" alt="" class="card-img mt-1" height="45" width="45">
+                                </div>
+                            </div>
+                            <div class=" col-auto card custom-card1">
+
+
+                                <div class="image-box1">
+                                    <img src="images/w7.png" alt="" class="card-img mt-1" height="45" width="45">
+                                </div>
+                            </div>
+                            <div class=" col-auto card custom-card1">
+
+
+                                <div class="image-box1">
+                                    <img src="images/w7.png" alt="" class="card-img mt-1" height="45" width="45">
+                                </div>
+                            </div>
+                            <div class=" col-auto card custom-card1">
+
+
+                                <div class="image-box1">
+                                    <img src="images/w7.png" alt="" class="card-img mt-1" height="45" width="45">
+                                </div>
+
+                            </div>
+
+
+
+                        </div>
+                        <div>
+                            <h4><span class="select">Display Size:</span>
+                                <span class="elite">1.8 inch</span>
+                            </h4>
+
+                        </div>
+                        <div class="select2">
+                            <h4>
+                                <span class="select1">1.8 inch</span>
+                            </h4>
+                            <h4>
+                                <span class="select3">49.784 mm</span>
+                            </h4>
+
+                        </div>
+                        <div class="select4">
+                            8 left
+                        </div>
+                        <div>
+                            <div>
+                                <h4>
+                                    <span class="select5">
+                                        Noise
+                                    </span>
+                                    <span class="select6">
+                                        Visiting Store
+                                    </span>
+                                </h4>
+                            </div>
+                            <div class="select7">
+                                Noise Icon 2 Elite Edition 1.8'' Display with Metallic Body and
+                                Bluetooth Calling Smartwatch (Elite Rose Gold Strap, Regular)
+                            </div>
+                            <div class="select8">
+                                <div class="select9">
+                                    <h4><span class="select10">4.2
+                                            <svg viewBox="0 0 25 30" fill="green" width="15">
+                                                <path
+                                                    d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z" />
+                                            </svg>
+
+                                        </span>
+                                        <span class="select11">35,709</span>
+                                    </h4>
+                                </div>
+                            </div>
+                            <div class="select12">
+                                <h4><span>
+                                        <svg width="20" height="20" fill="none" viewBox="0 0 12 12">
+                                            <path d=" M6 1.875v8.25M2.625 6.75 6 10.125 9.375 6.75" stroke="#008042ff"
+                                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+
+                                            </path>
+                                </h4>
+                                <h4>
+                                    <span class="">68 %</span>
+                                </h4>
+                                <h4>
+                                    <span class="select13">4,999</span>
+                                </h4>
+                                <h4>
+                                    <span class="select14">
+                                        ₹1,599
+
+                                    </span>
+                                </h4>
+                            </div>
+                            <div class="select15">
+                                <h6>
+                                    <span class="select16">
+                                        +₹19 Protect Promise
+                                        Fee >
+
+                                    </span>
+                                </h6>
+                            </div>
+
+                            <div class="offer-wrapper">
+                                <div class="offer-header">
+                                    <div class="wow-badge">
+                                        <img src="images/images.png" alt="" width="30px" height="30px" class="rounded">
+
+
+                                        <span class="wow-badge1">Apply offers for maximum savings</span>
+                                    </div>
+
+                                    <span class="arrow offer-arrow">⌃</span>
+                                </div>
+                                <div class="offer-body">
+                                    <h6 class="offer-body1">Buy at ₹1,519</h6>
+                                    <div class="exchang-box">
+                                        <span class="not-service1">Exchange offer</span>
+                                        <span class="not-service">Pincode not Serviceable</span>
+                                        <div class="exchang-box2">
+                                            <div class="exchange-box6">
+                                                <div class="exchang-box3">
+                                                    <div class="exchange-box4">
+                                                        <div class="exchange-box5">
+                                                            &#x1F600;
+                                                        </div>
+
+                                                    </div>
+                                                </div>
+
+                                            </div>
+                                            <div class="exchange-box7">
+
+
+                                                <p><b>Up to ₹300</b>
+                                                    <br> Change pincode to exchange item >
+                                                </p>
+                                            </div>
+                                        </div>
+
+                                    </div>
+                                    <div class="bank-offer">
+                                        <div class="bank-offer1 not-service1">
+                                            Bank Offers
+                                        </div>
+                                        <div class="bank-offer2">
+                                        </div>
+                                        <div class="bank-offer8">
+                                            <div class="bank-offer7">
+                                                <div class="bank-offer3">
+                                                    <div class="bank-offer10">
+                                                        <img src="images/s.webp" alt="">
+                                                    </div>
+                                                    <div class="bank-offer4">
+                                                        <div class="bank-offer5">
+                                                            <span>₹80 off</span>
+                                                        </div>
+                                                        <div class="bank-offer6">
+                                                            <span> Flipkart Axis</span>
+                                                        </div>
+                                                    </div>
+                                                    <div class="bank-offer11">
+                                                        <a href="">Apply</a>
+                                                    </div>
+
+                                                </div>
+                                                <div class="bank-offer9">
+                                                    Credit Card • Cashback
+                                                </div>
+
+                                            </div>
+                                            <div class="bank-offer7">
+                                                <div class="bank-offer3">
+                                                    <div class="bank-offer10">
+                                                        <img src="images/s.webp" alt="">
+                                                    </div>
+                                                    <div class="bank-offer4">
+                                                        <div class="bank-offer5">
+                                                            <span>₹80 off</span>
+                                                        </div>
+                                                        <div class="bank-offer6">
+                                                            <span> Flipkart Axis</span>
+                                                        </div>
+                                                    </div>
+                                                    <div class="bank-offer11">
+                                                        <a href="">Apply</a>
+                                                    </div>
+
+                                                </div>
+                                                <div class="bank-offer9">
+                                                    Credit Card • Cashback
+                                                </div>
+
+                                            </div>
+                                            <div class="bank-offer7">
+                                                <div class="bank-offer3">
+                                                    <div class="bank-offer10">
+                                                        <img src="images/s.webp" alt="">
+                                                    </div>
+                                                    <div class="bank-offer4">
+                                                        <div class="bank-offer5">
+                                                            <span>₹80 off</span>
+                                                        </div>
+                                                        <div class="bank-offer6">
+                                                            <span> Flipkart Axis</span>
+                                                        </div>
+                                                    </div>
+                                                    <div class="bank-offer11">
+                                                        <a href="">Apply</a>
+                                                    </div>
+
+                                                </div>
+                                                <div class="bank-offer9">
+                                                    Credit Card • Cashback
+                                                </div>
+
+                                            </div>
+                                            <div class="bank-offer7">
+                                                <div class="bank-offer3">
+                                                    <div class="bank-offer10">
+                                                        <img src="images/s.webp" alt="">
+                                                    </div>
+                                                    <div class="bank-offer4">
+                                                        <div class="bank-offer5">
+                                                            <span>₹80 off</span>
+                                                        </div>
+                                                        <div class="bank-offer6">
+                                                            <span> Flipkart Axis</span>
+                                                        </div>
+                                                    </div>
+                                                    <div class="bank-offer11">
+                                                        <a href="">Apply</a>
+                                                    </div>
+
+                                                </div>
+                                                <div class="bank-offer9">
+                                                    Credit Card • Cashback
+                                                </div>
+
+                                            </div>
+
+                                        </div>
+                                    </div>
+                                </div>
+
+
+                            </div>
+
+                            <div class="product-delivery">
+                                <div class="product-delivery1">
+                                    <h4>Dellivery details</h4>
+                                </div>
+                            </div>
+                            <div class="product-delivery2">
+                                <div class="product-delivery3">
+                                    <svg width="19" height="19" viewBox="0 0 17 18" fill="none">
+                                        <path
+                                            d="M9.08414 13.8688L8.68438 13.4214L8.68438 13.4214L9.08414 13.8688ZM6.91586 13.8688L7.31562 13.4214L6.91586 13.8688ZM12.4 6.75C12.4 8.16783 11.8481 9.50544 11.0906 10.6696C10.3343 11.832 9.39653 12.7851 8.68438 13.4214L9.4839 14.3162C10.2422 13.6387 11.2624 12.606 12.0964 11.3241C12.9292 10.0441 13.6 8.47922 13.6 6.75H12.4ZM11.1113 3.63873C11.9364 4.46389 12.4 5.58305 12.4 6.75H13.6C13.6 5.26479 13.01 3.84041 11.9598 2.7902L11.1113 3.63873ZM8 2.35C9.16695 2.35 10.2861 2.81357 11.1113 3.63873L11.9598 2.7902C10.9096 1.74 9.48521 1.15 8 1.15V2.35ZM4.88873 3.63873C5.71389 2.81357 6.83305 2.35 8 2.35V1.15C6.51479 1.15 5.09041 1.74 4.0402 2.7902L4.88873 3.63873ZM3.6 6.75C3.6 5.58305 4.06357 4.46389 4.88873 3.63873L4.0402 2.7902C2.99 3.84041 2.4 5.26479 2.4 6.75H3.6ZM7.31562 13.4214C6.60347 12.7851 5.66569 11.832 4.90943 10.6696C4.15193 9.50544 3.6 8.16783 3.6 6.75H2.4C2.4 8.47922 3.07077 10.0441 3.90359 11.3241C4.73765 12.606 5.75779 13.6387 6.5161 14.3162L7.31562 13.4214ZM8 13.8964C7.94117 13.8964 7.89717 13.887 7.81199 13.833C7.69818 13.7607 7.56373 13.643 7.31562 13.4214L6.5161 14.3162C6.93321 14.6889 7.34507 15.0964 8 15.0964V13.8964ZM8.68438 13.4214C8.43627 13.643 8.30182 13.7607 8.18801 13.833C8.10283 13.887 8.05883 13.8964 8 13.8964V15.0964C8.65493 15.0964 9.06679 14.6889 9.4839 14.3162L8.68438 13.4214ZM8 9.85C9.71208 9.85 11.1 8.46208 11.1 6.75H9.9C9.9 7.79934 9.04934 8.65 8 8.65V9.85ZM4.9 6.75C4.9 8.46208 6.28792 9.85 8 9.85V8.65C6.95066 8.65 6.1 7.79934 6.1 6.75H4.9ZM8 3.65C6.28792 3.65 4.9 5.03792 4.9 6.75H6.1C6.1 5.70066 6.95066 4.85 8 4.85V3.65ZM11.1 6.75C11.1 5.03792 9.71208 3.65 8 3.65V4.85C9.04934 4.85 9.9 5.70066 9.9 6.75H11.1Z"
+                                            fill="#333333ff" style="margin-left:12px; margin-bottom:12px;">
+                                        </path>
+
+                                    </svg>
+                                </div>
+                                <div class="product-delivery4">
+                                    Location not set
+                                </div>
+                                <div class="product-delivery5">
+                                    Select delivery location
+                                    <a href="">></a>
+                                </div>
+
+                            </div>
+                            <div class="product-delivery2 mt-2">
+                                <div class="product-delivery3">
+                                    <svg width="19" height="19" viewBox="0 0 17 18" fill="none">
+                                        <path
+                                            d="M9.08414 13.8688L8.68438 13.4214L8.68438 13.4214L9.08414 13.8688ZM6.91586 13.8688L7.31562 13.4214L6.91586 13.8688ZM12.4 6.75C12.4 8.16783 11.8481 9.50544 11.0906 10.6696C10.3343 11.832 9.39653 12.7851 8.68438 13.4214L9.4839 14.3162C10.2422 13.6387 11.2624 12.606 12.0964 11.3241C12.9292 10.0441 13.6 8.47922 13.6 6.75H12.4ZM11.1113 3.63873C11.9364 4.46389 12.4 5.58305 12.4 6.75H13.6C13.6 5.26479 13.01 3.84041 11.9598 2.7902L11.1113 3.63873ZM8 2.35C9.16695 2.35 10.2861 2.81357 11.1113 3.63873L11.9598 2.7902C10.9096 1.74 9.48521 1.15 8 1.15V2.35ZM4.88873 3.63873C5.71389 2.81357 6.83305 2.35 8 2.35V1.15C6.51479 1.15 5.09041 1.74 4.0402 2.7902L4.88873 3.63873ZM3.6 6.75C3.6 5.58305 4.06357 4.46389 4.88873 3.63873L4.0402 2.7902C2.99 3.84041 2.4 5.26479 2.4 6.75H3.6ZM7.31562 13.4214C6.60347 12.7851 5.66569 11.832 4.90943 10.6696C4.15193 9.50544 3.6 8.16783 3.6 6.75H2.4C2.4 8.47922 3.07077 10.0441 3.90359 11.3241C4.73765 12.606 5.75779 13.6387 6.5161 14.3162L7.31562 13.4214ZM8 13.8964C7.94117 13.8964 7.89717 13.887 7.81199 13.833C7.69818 13.7607 7.56373 13.643 7.31562 13.4214L6.5161 14.3162C6.93321 14.6889 7.34507 15.0964 8 15.0964V13.8964ZM8.68438 13.4214C8.43627 13.643 8.30182 13.7607 8.18801 13.833C8.10283 13.887 8.05883 13.8964 8 13.8964V15.0964C8.65493 15.0964 9.06679 14.6889 9.4839 14.3162L8.68438 13.4214ZM8 9.85C9.71208 9.85 11.1 8.46208 11.1 6.75H9.9C9.9 7.79934 9.04934 8.65 8 8.65V9.85ZM4.9 6.75C4.9 8.46208 6.28792 9.85 8 9.85V8.65C6.95066 8.65 6.1 7.79934 6.1 6.75H4.9ZM8 3.65C6.28792 3.65 4.9 5.03792 4.9 6.75H6.1C6.1 5.70066 6.95066 4.85 8 4.85V3.65ZM11.1 6.75C11.1 5.03792 9.71208 3.65 8 3.65V4.85C9.04934 4.85 9.9 5.70066 9.9 6.75H11.1Z"
+                                            fill="#333333ff" style="margin-left:12px; margin-bottom:12px;">
+                                        </path>
+
+                                    </svg>
+                                </div>
+                                <div class="product-delivery4">
+                                    Location not set
+                                </div>
+                                <div class="product-delivery5">
+                                    Select delivery location
+                                    <a href="">></a>
+                                </div>
+
+                            </div>
+                            <div class="product-delivery2 mt-2">
+                                <div class="product-delivery3">
+                                    <svg width="19" height="19" viewBox="0 0 17 18" fill="none">
+                                        <path
+                                            d="M9.08414 13.8688L8.68438 13.4214L8.68438 13.4214L9.08414 13.8688ZM6.91586 13.8688L7.31562 13.4214L6.91586 13.8688ZM12.4 6.75C12.4 8.16783 11.8481 9.50544 11.0906 10.6696C10.3343 11.832 9.39653 12.7851 8.68438 13.4214L9.4839 14.3162C10.2422 13.6387 11.2624 12.606 12.0964 11.3241C12.9292 10.0441 13.6 8.47922 13.6 6.75H12.4ZM11.1113 3.63873C11.9364 4.46389 12.4 5.58305 12.4 6.75H13.6C13.6 5.26479 13.01 3.84041 11.9598 2.7902L11.1113 3.63873ZM8 2.35C9.16695 2.35 10.2861 2.81357 11.1113 3.63873L11.9598 2.7902C10.9096 1.74 9.48521 1.15 8 1.15V2.35ZM4.88873 3.63873C5.71389 2.81357 6.83305 2.35 8 2.35V1.15C6.51479 1.15 5.09041 1.74 4.0402 2.7902L4.88873 3.63873ZM3.6 6.75C3.6 5.58305 4.06357 4.46389 4.88873 3.63873L4.0402 2.7902C2.99 3.84041 2.4 5.26479 2.4 6.75H3.6ZM7.31562 13.4214C6.60347 12.7851 5.66569 11.832 4.90943 10.6696C4.15193 9.50544 3.6 8.16783 3.6 6.75H2.4C2.4 8.47922 3.07077 10.0441 3.90359 11.3241C4.73765 12.606 5.75779 13.6387 6.5161 14.3162L7.31562 13.4214ZM8 13.8964C7.94117 13.8964 7.89717 13.887 7.81199 13.833C7.69818 13.7607 7.56373 13.643 7.31562 13.4214L6.5161 14.3162C6.93321 14.6889 7.34507 15.0964 8 15.0964V13.8964ZM8.68438 13.4214C8.43627 13.643 8.30182 13.7607 8.18801 13.833C8.10283 13.887 8.05883 13.8964 8 13.8964V15.0964C8.65493 15.0964 9.06679 14.6889 9.4839 14.3162L8.68438 13.4214ZM8 9.85C9.71208 9.85 11.1 8.46208 11.1 6.75H9.9C9.9 7.79934 9.04934 8.65 8 8.65V9.85ZM4.9 6.75C4.9 8.46208 6.28792 9.85 8 9.85V8.65C6.95066 8.65 6.1 7.79934 6.1 6.75H4.9ZM8 3.65C6.28792 3.65 4.9 5.03792 4.9 6.75H6.1C6.1 5.70066 6.95066 4.85 8 4.85V3.65ZM11.1 6.75C11.1 5.03792 9.71208 3.65 8 3.65V4.85C9.04934 4.85 9.9 5.70066 9.9 6.75H11.1Z"
+                                            fill="#333333ff" style="margin-left:12px; margin-bottom:12px;">
+                                        </path>
+
+                                    </svg>
+                                </div>
+                                <div class="product-delivery4">
+                                    Location not set
+                                </div>
+                                <div class="product-delivery5">
+                                    Select delivery location
+                                    <a href="">></a>
+                                </div>
+
+                            </div>
+
+                            <div>
+                                <div class="product-delivery6">
+
+                                </div>
+                            </div>
+                            <div class="manu-fatcharing">
+                                <div class="manu-fatcharing1">
+                                    <div class="exchang-box3 exchang-box4">
+
+
+                                        <a href="">
+                                            <img src="images/manufatcharing.webp" alt="" width="25px">
+                                    </div>
+                                    <span class="manu-fatcharing2"> Covers manufatcharing Defects</span>
+                                    </a>
+                                </div>
+                            </div>
+
+                            <div class="header-img1">
+                                <ul class="img-section">
+                                    <li class="img1">
+                                        <img src="images/seller-support-icon.svg" alt="">
+                                        <div class="text-img">45 crore+ Flipkart customers</div>
+                                    </li>
+                                    <li class="img1">
+                                        <img src="images/seller-support-icon.svg" alt="">
+                                        <div class="text-img">45 crore+ Flipkart customers</div>
+                                    </li>
+                                    <li class="img1">
+                                        <img src="images/seller-support-icon.svg" alt="">
+                                        <div class="text-img">45 crore+ Flipkart customers</div>
+                                    </li>
+
+
+                                </ul>
+                            </div>
+                            <div class="line">
+                                <div class="line1">
+
+                                </div>
+
+                            </div>
+                            <div class="que-ans">
+                                <div class="que-ans1">
+
+
+                                    <span class="queans-heading">Question And Answers</span>
+
+                                    <span class="arrow qa-arrow">⌃</span>
+
+                                </div>
+                                <div class="que-ans8">
+                                    <div class="que-ans2">
+
+                                        <div class="que-ans3">
+                                            <div class="que-ans4">
+                                                Esme chain bhi aati h or belt bhi
+
+                                            </div>
+                                            <div class="que-ans7">
+                                                <div class="que-ans5">
+                                                    Chain aati hain ismein
+                                                </div>
+                                                <div class="que-ans6">
+                                                    Verified buyer
+                                                </div>
+                                            </div>
+
+                                        </div>
+                                        <div class="que-ans3">
+                                            <div class="que-ans4">
+                                                Esme chain bhi aati h or belt bhi
+
+                                            </div>
+                                            <div class="que-ans7">
+                                                <div class="que-ans5">
+                                                    Chain aati hain ismein
+                                                </div>
+                                                <div class="que-ans6">
+                                                    Verified buyer
+                                                </div>
+                                            </div>
+
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="queans-show ">
+                                    <div class="queans1-show">
+                                        <button class=" btn queans2-show" data-bs-toggle="offcanvas"
+                                            data-bs-target="#mymodal">
+                                            Show All Questions & answer ></button>
+
+                                    </div>
+                                    <div class="offcanvas offcanvas-end" tabindex="-1" id="mymodal">
+                                        <div class="offcanvas-header">
+                                            <h5 class="offcanvas-title">Modal Title</h5>
+                                            <button class="btn-close" data-bs-dismiss="offcanvas">
+
+                                            </button>
+                                        </div>
+                                        <div class="offcanvas-body">
+                                            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Nam
+                                                vero voluptates facilis
+                                                blanditiis minus molestiae ullam necessitatibus vitae maxime
+                                                incidunt debitis harum
+                                                quo, iste nostrum, cumque beatae excepturi perferendis est
+                                                illo mollitia tenetur.
+                                                Asperiores obcaecati voluptas possimus porro magnam
+                                                exercitationem reiciendis eum
+                                                repudiandae sit amet voluptates id aliquid ut modi numquam,
+                                                ipsa sequi, dolores
+                                                molestias nisi? Alias non atque odit? Sed obcaecati eos
+                                                reiciendis autem eius
+                                                perspiciatis soluta recusandae et nemo esse inventore vel
+                                                est dignissimos beatae
+                                                nobis placeat error nulla, blanditiis ab! Voluptatem
+                                                perspiciatis doloribus
+                                                voluptatibus, aliquid sunt mollitia dicta, dolore aut
+                                                voluptate quae nemo iste
+                                                similique. Harum eligendi alias illum. Veniam impedit
+                                                adipisci fuga magnam animi non
+                                                ducimus dolorem nostrum excepturi nam? Voluptatum pariatur
+                                                libero commodi amet totam
+                                                quaerat fugit quo, fuga neque non quas sunt velit dolor!
+                                                Recusandae hic ex minus at,
+                                                consequatur sapiente impedit incidunt praesentium quae?
+                                                Itaque consectetur
+                                                repellendus excepturi at impedit! Temporibus autem quis
+                                                tempora voluptatem voluptate
+                                                molestiae perspiciatis magnam cumque ab! Veritatis ea
+                                                aperiam id voluptatibus
+                                                laudantium, magni rem nisi recusandae optio doloribus
+                                                dolorum maxime nemo
+                                                repudiandae animi eaque. Quae minus quas nobis consequatur
+                                                ex mollitia cum quis illo
+                                                excepturi. Doloribus nobis accusantium eligendi nesciunt
+                                                veritatis culpa quam
+                                                corporis hic eum fugiat, sapiente, omnis ea impedit adipisci
+                                                dolorem porro harum
+                                                pariatur officiis inventore perspiciatis. Quia quae ipsa
+                                                culpa voluptates
+                                                voluptatum? Non voluptatibus, eveniet ea doloremque velit
+                                                repudiandae quidem sequi
+                                                optio voluptate! Dolor quibusdam error aliquam,
+                                                reprehenderit suscipit mollitia quis
+                                                repellendus obcaecati sapiente quae magni impedit optio
+                                                atque pariatur ea accusamus
+                                                deleniti expedita minima quisquam fugiat consequuntur
+                                                molestiae. Soluta rerum
+                                                commodi dolores, quis accusantium quam. Expedita omnis
+                                                voluptatibus eligendi hic
+                                                sapiente obcaecati reprehenderit magnam provident culpa quis
+                                                pariatur a unde
+                                                corrupti, cumque ipsam quisquam, mollitia dignissimos
+                                                ratione ipsum maxime
+                                                perferendis officia laboriosam iusto? Eum nostrum quo quia
+                                                ullam voluptas officia
+                                                porro ab minima assumenda explicabo incidunt, vel illum
+                                                alias enim blanditiis
+                                                deserunt amet nesciunt laboriosam? Enim laudantium repellat
+                                                officiis culpa
+                                                repudiandae quas deserunt consectetur accusamus sunt
+                                                voluptate. Repellendus sed
+                                                nulla iure quas corrupti eveniet veritatis exercitationem
+                                                cum aliquam iste qui odit,
+                                                tempore dolorum, non temporibus consectetur hic sint, quis
+                                                ad? Consectetur earum
+                                                totam provident veniam ipsa, enim placeat impedit. Debitis
+                                                reiciendis totam dicta
+                                                vero cumque distinctio illum voluptatum. Temporibus, vero
+                                                rerum, modi et qui ullam
+                                                similique velit dolores minima eum ea vel reiciendis,
+                                                assumenda ex odio adipisci
+                                                ipsam maiores? Nobis corporis ipsum aliquid obcaecati sint
+                                                magni labore debitis ex
+                                                dolorum cumque omnis itaque porro, illum dicta ducimus!
+                                                Ratione adipisci repudiandae
+                                                voluptatibus iure optio ducimus vitae sit aliquam
+                                                perspiciatis deleniti, atque
+                                                tenetur exercitationem assumenda laborum corporis! Ex,
+                                                mollitia consectetur? Enim
+                                                sapiente ab et iste dolorem doloremque atque temporibus nam
+                                                quae, corporis
+                                                praesentium debitis est similique repellat quibusdam odit
+                                                doloribus eos autem
+                                                adipisci. Magnam laborum voluptates eveniet ipsum voluptate
+                                                praesentium iure? Minima
+                                                possimus molestiae consequatur praesentium repudiandae
+                                                libero fugiat modi,
+                                                blanditiis aspernatur fugit reiciendis, dolorem similique
+                                                sint soluta autem atque
+                                                obcaecati nihil itaque dolores vitae totam? Quia, est saepe.
+                                                Illum dignissimos
+                                                deleniti temporibus, quis odit provident inventore obcaecati
+                                                quas sunt libero rem
+                                                adipisci perspiciatis molestiae exercitationem?</p>
+                                        </div>
+                                        <div class="p-3 border-top">
+                                            <button class="btn btn-danger" data-bs-dismiss="offcanvas">
+                                                Close
+                                            </button>
+                                            <button class="btn btn-primary">
+                                                Save
+                                            </button>
+                                        </div>
+
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="que-ans">
+                                <div class="que-ans1">
+
+
+                                    <span class="queans-heading">Frequently Bought Together</span>
+
+                                    <span class="arrow qa-arrow">⌃</span>
+
+                                </div>
+                                <div class="que-ans8">
+                                    <div class="d-flex align-items-center fbt-item">
+                                        <img src="images/w10.webp" class="fbt-img">
+
+                                        <div class="fbt-details ms-3">
+                                            <p class="mb-1 small-text">just like • <span>This product</span></p>
+                                            <p class="mb-1">Set Of 2 Rose Gold Watch With Heart Bracelet</p>
+                                            <p class="price">
+                                                <span class="discount">86% ₹1,999</span>
+                                                <del>₹2888</del>
+                                            </p>
+                                        </div>
+
+
+                                        <input type="checkbox" checked class="form-check-input">
+                                    </div>
+                                    <div class="d-flex align-items-center fbt-item">
+                                        <img src="images/w10.webp" class="fbt-img">
+
+                                        <div class="fbt-details ms-3">
+                                            <p class="mb-1 small-text">just like • <span>This product</span></p>
+                                            <p class="mb-1">Set Of 2 Rose Gold Watch With Heart Bracelet</p>
+                                            <p class="price">
+                                                <span class="discount">86% ₹1,999</span>
+                                                <del>₹2888</del>
+                                            </p>
+                                        </div>
+
+
+                                        <input type="checkbox" class="form-check-input">
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="p-3 border-top btn3">
+                                <button class="btn btn2 btn-secondary">
+                                    Buy at ₹288
+                                </button>
+                                <button class="btn btn1 btn-warning">
+                                    Add 1 item to cart
+                                </button>
+                            </div>
+
+                        </div>
+
+
+
+
+
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    </div>
+    </div>
+    </div>
+    </div>
+
+
+
+    <script>
+        // Offer Arrow
+        document.querySelector(".offer-arrow").addEventListener("click", function () {
+            document.querySelector(".offer-body").classList.toggle("hide-offer");
+            this.classList.toggle("rotate");
+        });
+
+        document.addEventListener("DOMContentLoaded", function () {
+
+            const qaArrows = document.querySelectorAll(".qa-arrow");
+
+            qaArrows.forEach(function (arrow) {
+
+                arrow.addEventListener("click", function () {
+
+                    // closest que-ans container find કરો
+                    const parent = this.closest(".que-ans");
+
+                    // એના અંદર જે .que-ans8 છે એ select કરો
+                    const body = parent.querySelector(".que-ans8");
+
+                    body.classList.toggle("d-none");
+                    this.classList.toggle("rotate");
+
+                });
+
+            });
+
+        });
+
+    </script>
+
+ <div id="header-footer">
+        <div class="container">
+            <div class="row">
+                <div class="col">
+                    <div class="footer-description">
+                        <div>
+                            <div class="footer-text">
+                                ABOUT
+                            </div>
+                            <a href="" class="text-description">Contact us</a>
+                            <a href="" class="text-description">About us</a>
+                            <a href="" class="text-description">Careeers</a>
+                            <a href="" class="text-description">Flipkart Stories</a>
+                            <a href="" class="text-description">Press</a>
+                            <a href="" class="text-description">Corporate Information</a>
+
+
+                        </div>
+                        <div>
+                            <div class="footer-text">
+                                GROUP COMPANIES
+                            </div>
+                            <a href="" class="text-description">Myntra</a>
+                            <a href="" class="text-description">Cleartrip</a>
+                            <a href="" class="text-description">Shopsy</a>
+
+                        </div>
+                        <div>
+                            <div class="footer-text">
+                                HELP
+                            </div>
+                            <a href="" class="text-description">Payments</a>
+                            <a href="" class="text-description">Shipping</a>
+                            <a href="" class="text-description">Cancellation & Returns</a>
+                            <a href="" class="text-description">FAQ</a>
+
+                        </div>
+                        <div>
+                            <div class="footer-text">
+                                CONSUMER POLICY
+                            </div>
+                            <a href="" class="text-description">Cancellation & Returns</a>
+                            <a href="" class="text-description">Terms Of Use</a>
+                            <a href="" class="text-description">Security</a>
+                            <a href="" class="text-description">Privacy</a>
+                            <a href="" class="text-description">Sitemap</a>
+                            <a href="" class="text-description">Grievance Redressal</a>
+                            <a href="" class="text-description">EPR Compliance</a>
+                            <a href="" class="text-description">FSSAI Food Safety Connect App</a>
+
+                        </div>
+                        <div class="mail footer-mail">
+                            <div class="footer-text">
+                                Mail us:
+                            </div>
+                            <div class="mail-desgin">
+                                <p class="mail-description">Flipkart Internet Private Limited, </p>
+                                <p class="mail-description"> Buildings Alyssa, Begonia & </p>
+                                <p class="mail-description"> Clove Embassy Tech Village, </p>
+                                <p class="mail-description"> Outer Ring Road, Devarabeesanahalli Village, </p>
+                                <p class="mail-description"> Bengaluru, 560103, </p>
+                                <p class="mail-description"> Karnataka, India </p>
+                            </div>
+                            <div class="footer-text">
+                                Social:
+
+                            </div>
+                            <div class="icon-desgin">
+                                <div class="footer-icon">
+                                    <a href="">
+                                        <img src="images/x.svg" alt="" aria-label="Twitter">
+                                    </a>
+                                </div>
+                                <div class="footer-icon">
+                                    <a href="">
+                                        <img src="images/facebook.svg" alt="" aria-label="Facebook">
+                                    </a>
+                                </div>
+                                <div class="footer-icon">
+                                    <a href="">
+                                        <img src="images/youtube.svg" alt="" aria-label="YouTube">
+                                    </a>
+                                </div>
+
+                            </div>
+                        </div>
+                        <div class="mail">
+                            <div class="footer-text">
+                                Registered Office Address:
+                            </div>
+                            <p class="mail-description">Flipkart Internet Private Limited, </p>
+                            <p class="mail-description"> Buildings Alyssa, Begonia & </p>
+                            <p class="mail-description"> Clove Embassy Tech Village, </p>
+                            <p class="mail-description"> Outer Ring Road, Devarabeesanahalli Village, </p>
+                            <p class="mail-description"> Bengaluru, 560103, </p>
+                            <p class="mail-description"> Karnataka, India </p>
+                            <p class="mail-description"> CIN : U51109KA2012PTC066107 </p>
+                            <p class="mail-description"> Telephone:
+
+                                <a href="">044-45614700</a>
+                                /
+                                <a href="">044-67415800</a>
+                            </p>
+                        </div>
+
+
+
+                    </div>
+
+                </div>
+                <div class="footer-last">
+                    <div class="footer-last1">
+                        <img src="images/b.svg" alt="" height="12" width="13">
+                        <a href="">Become a Seller</a>
+                    </div>
+                    <div class="footer-last1">
+                        <img src="images/a.svg" alt="" height="12" width="13">
+                        <a href="">Advertise</a>
+                    </div>
+                    <div class="footer-last1">
+                        <img src="images/g.svg" alt="" height="12" width="13">
+                        <a href="">Gift Cards</a>
+                    </div>
+                    <div class="footer-last1">
+                        <img src="images/h.svg" alt="" height="12" width="13">
+                        <a href="">Help Center</a>
+                    </div>
+                    <span>
+                        © 2007-2026 Flipkart.com
+                    </span>
+                    <img src="images/p.svg" alt="">
+
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+
+</body>
+
+</html>

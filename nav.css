@@ -1,0 +1,272 @@
+body {
+    background-color: #f1f3f6;
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+    /* scroll hatade */
+}
+
+element.style {
+    --sm-max-width: 480px;
+    --md-max-width: 996px;
+    --lg-max-width: 1600px;
+}
+
+:root {
+    --font-regular: 400;
+    --font-medium: 500;
+    --font-bold: 600;
+    --font-size-regular: 14px;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    -webkit-tap-highlight-color: transparent;
+}
+
+div {
+    display: block;
+    unicode-bidi: isolate;
+}
+
+#header {
+    background-color: #fff;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.12);
+    position: sticky;
+    top: 0;
+    z-index: 9999;
+    padding: 10px 16px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-family: inter_regular, fallback-inter_regular, Arial, sans-serif;
+
+
+
+
+}
+
+.center {
+    flex: 1;
+    margin: 0 20px;
+
+}
+
+.center input {
+    width: 100%;
+}
+
+.right {
+    display: flex;
+    gap: 20px;
+    white-space: nowrap;
+}
+
+#header .navbar {
+    padding: 10px 10px;
+    /* thodu ochu padding */
+}
+
+/* Logo */
+#header .navbar-brand img {
+    margin-right: 36px;
+    display: flex;
+    justify-content: flex-start;
+
+}
+
+/* Search bar */
+.fk-search {
+    width: 100%;
+
+    /* ochu kari didhu */
+    margin: 0;
+    justify-content: flex-start;
+    font-family: inter_regular, fallback-inter_regular, Arial, sans-serif;
+    font-size: 12px;
+
+    :root {
+        --font-regular: 400;
+        --font-medium: 500;
+        --font-bold: 600;
+        --font-size-regular: 14px;
+    }
+
+    :root {
+        --dropdown-border-radius: 12px;
+        --dropdown-border-radius-sm: 8px;
+        --dropdown-border-radius-xs: 4px;
+        --dropdown-spacing-xs: 4px;
+        --dropdown-spacing-sm: 8px;
+        --dropdown-spacing-md: 12px;
+        --dropdown-spacing-lg: 16px;
+        --dropdown-spacing-xl: 20px;
+        --marketplace-item-width: 280px;
+        --marketplace-item-height: 60px;
+        --marketplace-icon-size: 48px;
+        --radio-button-size: 20px;
+        --selected-gradient: linear-gradient(135deg, #d6efff, #fff);
+        --app-section-bg: var(--smoke-white);
+        --app-qr-bg: var(--white);
+        --app-qr-border: var(--brderGrey);
+    }
+}
+
+navbar-nav {
+    align-items: center;
+    display: flex;
+    font-family: inter_regular, fallback-inter_regular, Arial, sans-serif;
+    letter-spacing: 0;
+    font-size: 12px;
+
+    font-display: swap;
+    font-family: inter_regular;
+    font-style: normal;
+    font-weight: 400;
+}
+
+
+
+img {
+    overflow-clip-margin: content-box;
+    overflow: clip;
+}
+
+.fk-search .fk-input {
+    height: 50px;
+    border-radius: 10px;
+    padding-left: 36px;
+    /* icon thodu ochu */
+    font-size: 20px;
+    display: inline-block;
+    position: relative;
+    width: 100%;
+    background-color: rgb(240, 245, 255);
+    background-image: url("images/search.svg");
+    background-repeat: no-repeat;
+    background-position: 10px center;
+    background-size: 22px;
+    box-sizing: border-box;
+}
+
+
+/* Center middle column */
+
+/* Right menu */
+
+img {
+    overflow-clip-margin: content-box;
+    overflow: clip;
+}
+
+
+
+/* Hover effects */
+
+/* Nav icons */
+
+.fyxz {
+    display: flex;
+    gap: 5px;
+    /* minimal spacing */
+    justify-content: flex-end;
+    align-items: center;
+    padding-left: 50 52px;
+    font-size: 20px;
+    font-weight: 200;
+
+    color: #212121;
+    font-family: var(--font-interSemiBold, Arial, sans-serif);
+    text-align: center;
+
+    /* line break bandh */
+
+    /* bahar jato text hide */
+
+}
+
+.nav-item img {
+    height: 40px;
+    width: 40px;
+
+}
+
+.YWJtky {
+    box-sizing: border-box;
+    justify-content: space-between;
+    max-width: var(--lg-max-width);
+    padding: 12px 28px;
+    position: sticky;
+    top: 0;
+    width: 100%;
+    z-index: 99999;
+    margin-right: 12px;
+}
+
+
+
+
+@media (max-width: 767px) and (max-width:1191px) {
+    #header #mynavbar {
+        direction: left;
+    }
+
+    .fk-search .fk-input {
+        height: 50px;
+        border-radius: 10px;
+        padding-left: 36px;
+        /* icon thodu ochu */
+        font-size: 20px;
+        display: inline-block;
+        position: relative;
+        width: 100%;
+        background-color: rgb(240, 245, 255);
+        background-image: url("images/search.svg");
+        background-repeat: no-repeat;
+        background-position: 10px center;
+        background-size: 22px;
+        box-sizing: border-box;
+    }
+
+
+    .ua {
+        display: none;
+    }
+
+    #header .login-text {
+        font-size: 25px;
+    }
+
+    #header .fk-input {
+        margin-bottom: 10px;
+    }
+
+    .navbar-toggler {
+        margin-right: 25px;
+    }
+}
+
+
+/* header body part */
+
+.header-body {
+    background: #fff;
+    padding: 12px 8px;
+    margin: 14px 35px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.12);
+}
+
+.fyx {
+    font-size: 16px;
+    font-weight: 600;
+    color: #212121;
+    font-family: var(--font-interSemiBold, Arial, sans-serif);
+    text-align: center;
+    white-space: nowrap;
+    /* line break bandh */
+    overflow: hidden;
+    /* bahar jato text hide */
+    text-overflow: ellipsis
+}

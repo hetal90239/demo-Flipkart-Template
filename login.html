@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0 shrink-to-fit=no">
+    <link rel="stylesheet" href="css/bootstrap.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="login.css">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+    <title>Login</title>
+</head>
+<script>
+    $(function () {
+
+        function setPlaceholder() {
+            const $input = $('.fk-input');
+
+            if ($(window).width() <= 767) {
+                $input.attr('placeholder', $input.data('mobile'));
+            } else {
+                $input.attr('placeholder', $input.data('desktop'));
+            }
+        }
+
+        setPlaceholder();
+        $(window).on('resize', setPlaceholder);
+    });
+
+</script>
+
+<body>
+    <div class="header-wrapper">
+        <div id="header">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-12">
+
+                        <nav class="navbar navbar-expand-lg navbar-light"
+                            style="--sm-max-width: 480px; --md-max-width: 996px; --lg-max-width: 1600px;">
+                            <div class="nav-top">
+                                <div class="hader-img">
+
+
+                                    <div class="order-1 order-lg-1  header-left">
+
+                                        <a href="flipkart.html" class="navbar-brand">
+                                            <img src="images/flipkart-plus_8d85f4.png" alt="" width="75" height="">
+                                        </a>
+                                        <a href="" class="font">Expoler
+                                            <img src="images/f1.png" alt="" width="10">
+                                            <span class="font1">plus</span>
+                                        </a>
+
+
+                                    </div>
+                                </div>
+
+
+                                <div class=" order-2 order-lg-3 xbc">
+
+
+
+                                    <ul class="navbar-nav  ms-auto align-items-center gap-4 xyza"
+                                        style="box-sizing:border-box;">
+                                        <div class="aa2">
+                                            <a href="" class="nav-link" title="">
+                                                <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIj4KICA8ZyBjbGlwLXBhdGg9InVybCgjY2xpcDBfMTE1NzBfODc5OTgpIj4KICAgIDxwYXRoIGQ9Ik0xOCAyMC4yNVYzLjc1QzE4IDIuOTIxNTcgMTcuMzI4NCAyLjI1IDE2LjUgMi4yNUw3LjUgMi4yNUM2LjY3MTU3IDIuMjUgNiAyLjkyMTU3IDYgMy43NUw2IDIwLjI1QzYgMjEuMDc4NCA2LjY3MTU3IDIxLjc1IDcuNSAyMS43NUgxNi41QzE3LjMyODQgMjEuNzUgMTggMjEuMDc4NCAxOCAyMC4yNVoiIHN0cm9rZT0iYmxhY2siIHN0cm9rZS13aWR0aD0iMS40IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz4KICAgIDxwYXRoIGQ9Ik0xMiAxMC4xMDU1TDEyIDE3LjYwNTUiIHN0cm9rZT0iYmxhY2siIHN0cm9rZS13aWR0aD0iMS40IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz4KICAgIDxwYXRoIGQ9Ik05Ljc1IDE1LjM1NTVMMTIgMTcuNjA1NUwxNC4yNSAxNS4zNTU1IiBzdHJva2U9ImJsYWNrIiBzdHJva2Utd2lkdGg9IjEuNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+CiAgICA8cGF0aCBkPSJNMTAuNSA0LjVIMTMuNSIgc3Ryb2tlPSJibGFjayIgc3Ryb2tlLXdpZHRoPSIxLjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgogIDwvZz4KICA8ZGVmcz4KICAgIDxjbGlwUGF0aCBpZD0iY2xpcDBfMTE1NzBfODc5OTgiPgogICAgICA8cmVjdCB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIGZpbGw9IndoaXRlIi8+CiAgICA8L2NsaXBQYXRoPgogIDwvZGVmcz4KPC9zdmc+Cg=="
+                                                    alt="" height="24">
+                                            </a>
+                                        </div>
+
+                                        <li class="nav-item dropdown profile-wrap" style="cursor: pointer;">
+                                            <div class="login-btn d-flex align-items-center">
+                                                <a href="login.html" class="nav-link d-flex align-items-center gap-1">
+                                                    <span class="login-text">Login</span>
+                                                </a>
+
+
+
+                                            </div>
+                                            <div class="dropdown-menu login-menu " style="width:280px;">
+                                                <div class="login-header xyzc">
+                                                    <span class="new-user">New customer?</span>
+                                                    <a href="#" class="signup-link">Sign Up</a>
+                                                </div>
+                                                <div class="dropdown-divider"></div>
+                                                <a class="dropdown-item" href="#"> <i class="bi bi-person"></i> My
+                                                    Profile</a>
+                                                <a class="dropdown-item" href=""><i class="bi bi-box"></i> Order</a>
+                                                <a class="dropdown-item" href=""><i class="bi bi-heart"></i>
+                                                    Wishlist</a>
+                                            </div>
+                                        </li>
+
+                                        <li class="nav-item dropdown cat-dropdown1">
+                                            <a class="nav-link dropdown-toggle " href="#" role="button"
+                                                data-bs-toggle="dropdown" aria-expanded="false">
+                                                <span>
+
+                                                    More</span>
+                                            </a>
+
+                                            <ul class="dropdown-menu">
+                                                <li><a class="dropdown-item" href="#">Action</a></li>
+                                                <li><a class="dropdown-item" href="#">Another action</a></li>
+                                                <li>
+                                                    <hr class="dropdown-divider">
+                                                </li>
+                                                <li><a class="dropdown-item" href="#">Something else here</a></li>
+                                            </ul>
+                                        </li>
+
+                                        <li class="nav-item   xyzb">
+                                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                                                fill="currentColor" class="bi bi-cart" viewBox="0 0 16 16">
+                                                <path
+                                                    d="M0 1.5A.5.5 0 0 1 .5 1H2a.5.5 0 0 1 .485.379L2.89 3H14.5a.5.5 0 0 1 .491.592l-1.5 8A.5.5 0 0 1 13 12H4a.5.5 0 0 1-.491-.408L2.01 3.607 1.61 2H.5a.5.5 0 0 1-.5-.5M3.102 4l1.313 7h8.17l1.313-7zM5 12a2 2 0 1 0 0 4 2 2 0 0 0 0-4m7 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4m-7 1a1 1 0 1 1 0 2 1 1 0 0 1 0-2m7 0a1 1 0 1 1 0 2 1 1 0 0 1 0-2" />
+                                            </svg>
+                                            <a href="become-a-seller.html" class="nav-link me-2" title="cart">Cart</a>
+                                        </li>
+
+
+
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="order-3 order-lg-2 ybc">
+                                <form class="fk-search col-sm-12  fyxz ">
+                                    <input class="form-control fk-input" type="text"
+                                        placeholder="Search for Products, Brands and More"
+                                        data-mobile="Search products."
+                                        data-desktop="Search for Products, Brands and More" class="col-lg">
+                                    <button type="submit" class="search-btn">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16"
+                                            fill="currentColor" class="bi bi-search" viewBox="0 0 16 16">
+                                            <path
+                                                d="M11.742 10.344a6.5 6.5 0 1 0-1.397 1.398h-.001q.044.06.098.115l3.85 3.85a1 1 0 0 0 1.415-1.414l-3.85-3.85a1 1 0 0 0-.115-.1zM12 6.5a5.5 5.5 0 1 1-11 0 5.5 5.5 0 0 1 11 0" />
+                                        </svg>
+                                    </button>
+                                </form>
+                            </div>
+                        </nav>
+                    </div>
+                </div>
+
+            </div>
+
+
+        </div>
+    </div>
+    <div class="header-body">
+        <div class="container">
+            <div class="row ">
+                <div class="col-auto  d-flex align-items:center">
+                    <ul class="navbar-nav">
+
+
+                        <li class="nav-item dropdown cat-dropdown">
+                            <a class="nav-link dropdown-toggle " href="#" role="button" data-bs-toggle="dropdown"
+                                aria-expanded="false">
+                                <span>
+
+                                    Electronics</span>
+                            </a>
+
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="#">Action</a></li>
+                                <li><a class="dropdown-item" href="#">Another action</a></li>
+                                <li>
+                                    <hr class="dropdown-divider">
+                                </li>
+                                <li><a class="dropdown-item" href="#">Something else here</a></li>
+                        </li>
+                    </ul>
+
+
+                </div>
+                <div class="col-auto  d-flex align-items:center">
+                    <ul class="navbar-nav">
+
+
+                        <li class="nav-item dropdown cat-dropdown">
+                            <a class="nav-link dropdown-toggle " href="#" role="button" data-bs-toggle="dropdown"
+                                aria-expanded="false">
+                                <span>
+
+                                    TVs & Appliances</span>
+                            </a>
+
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="#">Action</a></li>
+                                <li><a class="dropdown-item" href="#">Another action</a></li>
+                                <li>
+                                    <hr class="dropdown-divider">
+                                </li>
+                                <li><a class="dropdown-item" href="#">Something else here</a></li>
+                        </li>
+                    </ul>
+
+
+                </div>
+                <div class="col-auto  d-flex align-items:center">
+                    <ul class="navbar-nav">
+
+
+                        <li class="nav-item dropdown cat-dropdown">
+                            <a class="nav-link dropdown-toggle " href="#" role="button" data-bs-toggle="dropdown"
+                                aria-expanded="false">
+                                <span>
+
+                                    Men</span>
+                            </a>
+
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="#">Action</a></li>
+                                <li><a class="dropdown-item" href="#">Another action</a></li>
+                                <li>
+                                    <hr class="dropdown-divider">
+                                </li>
+                                <li><a class="dropdown-item" href="#">Something else here</a></li>
+                        </li>
+                    </ul>
+
+
+                </div>
+                <div class="col-auto  d-flex align-items:center">
+                    <ul class="navbar-nav">
+
+
+                        <li class="nav-item dropdown cat-dropdown">
+                            <a class="nav-link dropdown-toggle " href="#" role="button" data-bs-toggle="dropdown"
+                                aria-expanded="false">
+                                <span>
+
+                                    Women</span>
+                            </a>
+
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="#">Action</a></li>
+                                <li><a class="dropdown-item" href="#">Another action</a></li>
+                                <li>
+                                    <hr class="dropdown-divider">
+                                </li>
+                                <li><a class="dropdown-item" href="#">Something else here</a></li>
+                        </li>
+                    </ul>
+
+
+                </div>
+                <div class="col-auto  d-flex align-items:center">
+                    <ul class="navbar-nav">
+
+
+                        <li class="nav-item dropdown cat-dropdown">
+                            <a class="nav-link dropdown-toggle " href="#" role="button" data-bs-toggle="dropdown"
+                                aria-expanded="false">
+                                <span>
+
+                                    Baby & Kids</span>
+                            </a>
+
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="#">Action</a></li>
+                                <li><a class="dropdown-item" href="#">Another action</a></li>
+                                <li>
+                                    <hr class="dropdown-divider">
+                                </li>
+                                <li><a class="dropdown-item" href="#">Something else here</a></li>
+                        </li>
+                    </ul>
+
+
+                </div>
+                <div class="col-auto  d-flex align-items:center">
+                    <ul class="navbar-nav">
+
+
+                        <li class="nav-item dropdown cat-dropdown">
+                            <a class="nav-link dropdown-toggle " href="#" role="button" data-bs-toggle="dropdown"
+                                aria-expanded="false">
+                                <span>
+
+                                    Home & Furniture</span>
+                            </a>
+
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="#">Action</a></li>
+                                <li><a class="dropdown-item" href="#">Another action</a></li>
+                                <li>
+                                    <hr class="dropdown-divider">
+                                </li>
+                                <li><a class="dropdown-item" href="#">Something else here</a></li>
+                        </li>
+                    </ul>
+
+
+                </div>
+                <div class="col-auto  d-flex align-items:center">
+                    <ul class="navbar-nav">
+
+
+                        <li class="nav-item dropdown cat-dropdown">
+                            <a class="nav-link dropdown-toggle " href="#" role="button" data-bs-toggle="dropdown"
+                                aria-expanded="false">
+                                <span>
+
+                                    Sports, Books & More</span>
+                            </a>
+
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="#">Action</a></li>
+                                <li><a class="dropdown-item" href="#">Another action</a></li>
+                                <li>
+                                    <hr class="dropdown-divider">
+                                </li>
+                                <li><a class="dropdown-item" href="#">Something else here</a></li>
+                        </li>
+                    </ul>
+
+
+                </div>
+                <div class="col-auto  d-flex align-items:center">
+                    <ul class="navbar-nav">
+
+
+                        <li class="nav-item dropdown cat-dropdown">
+                            <a class="nav-link" href="#" role="button" aria-expanded="false">
+                                <span>Flights</span>
+                            </a>
+
+
+                        </li>
+                    </ul>
+
+
+                </div>
+                <div class="col-auto  d-flex align-items:center">
+                    <ul class="navbar-nav">
+
+
+                        <li class="nav-item dropdown cat-dropdown">
+                            <a class="nav-link" href="#" role="button" aria-expanded="false">
+                                <span>Offer Zone</span>
+                            </a>
+
+
+                        </li>
+                    </ul>
+
+
+                </div>
+
+
+
+            </div>
+        </div>
+    </div>
+    <div class="header-body1">
+        <div class="container">
+            <div class="row ">
+                <div class="col col-2-4 happy abc">
+                    <div class="happy2">
+                        <span class="headerbody1-login">
+                            <span>Login</span>
+                        </span>
+                        <p class="happy1">
+                            <span>Get access to your Orders, Wishlist and Recommendations</span>
+                        </p>
+
+                    </div>
+                </div>
+                <div class="col col-4-6 headerbody1-login1">
+                    <div>
+                        <form action="">
+                            <div class="input-box">
+                                <input type="text" class="happy4">
+                                <label class="happy5">Enter Email / Mobile number</label>
+
+                            </div>
+                            <div class="happy6">
+
+                                By continuing, you agree to Flipkart's
+                                <a href="#" class="terms">Terms of Use</a> and
+                                <a href="#" class="terms">Privacy Policy</a>.
+                                </>
+
+
+                            </div>
+                            <button class="otp-btn">Request OTP</button>
+                            <div class="signup">
+                                <a href="#" class="happy7">New to Flipkart? Create an account</a>
+                            </div>
+
+
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div id="header-footer">
+        <div class="container">
+            <div class="row">
+                <div class="col">
+                    <div class="footer-description">
+                        <div>
+                            <div class="footer-text">
+                                ABOUT
+                            </div>
+                            <a href="" class="text-description">Contact us</a>
+                            <a href="" class="text-description">About us</a>
+                            <a href="" class="text-description">Careeers</a>
+                            <a href="" class="text-description">Flipkart Stories</a>
+                            <a href="" class="text-description">Press</a>
+                            <a href="" class="text-description">Corporate Information</a>
+
+
+                        </div>
+                        <div>
+                            <div class="footer-text">
+                                GROUP COMPANIES
+                            </div>
+                            <a href="" class="text-description">Myntra</a>
+                            <a href="" class="text-description">Cleartrip</a>
+                            <a href="" class="text-description">Shopsy</a>
+
+                        </div>
+                        <div>
+                            <div class="footer-text">
+                                HELP
+                            </div>
+                            <a href="" class="text-description">Payments</a>
+                            <a href="" class="text-description">Shipping</a>
+                            <a href="" class="text-description">Cancellation & Returns</a>
+                            <a href="" class="text-description">FAQ</a>
+
+                        </div>
+                        <div>
+                            <div class="footer-text">
+                                CONSUMER POLICY
+                            </div>
+                            <a href="" class="text-description">Cancellation & Returns</a>
+                            <a href="" class="text-description">Terms Of Use</a>
+                            <a href="" class="text-description">Security</a>
+                            <a href="" class="text-description">Privacy</a>
+                            <a href="" class="text-description">Sitemap</a>
+                            <a href="" class="text-description">Grievance Redressal</a>
+                            <a href="" class="text-description">EPR Compliance</a>
+                            <a href="" class="text-description">FSSAI Food Safety Connect App</a>
+
+                        </div>
+                        <div class="mail footer-mail">
+                            <div class="footer-text">
+                                Mail us:
+                            </div>
+                            <div class="mail-desgin">
+                                <p class="mail-description">Flipkart Internet Private Limited, </p>
+                                <p class="mail-description"> Buildings Alyssa, Begonia & </p>
+                                <p class="mail-description"> Clove Embassy Tech Village, </p>
+                                <p class="mail-description"> Outer Ring Road, Devarabeesanahalli Village, </p>
+                                <p class="mail-description"> Bengaluru, 560103, </p>
+                                <p class="mail-description"> Karnataka, India </p>
+                            </div>
+                            <div class="footer-text">
+                                Social:
+
+                            </div>
+                            <div class="icon-desgin">
+                                <div class="footer-icon">
+                                    <a href="">
+                                        <img src="images/x.svg" alt="" aria-label="Twitter">
+                                    </a>
+                                </div>
+                                <div class="footer-icon">
+                                    <a href="">
+                                        <img src="images/facebook.svg" alt="" aria-label="Facebook">
+                                    </a>
+                                </div>
+                                <div class="footer-icon">
+                                    <a href="">
+                                        <img src="images/youtube.svg" alt="" aria-label="YouTube">
+                                    </a>
+                                </div>
+
+                            </div>
+                        </div>
+                        <div class="mail">
+                            <div class="footer-text">
+                                Registered Office Address:
+                            </div>
+                            <p class="mail-description">Flipkart Internet Private Limited, </p>
+                            <p class="mail-description"> Buildings Alyssa, Begonia & </p>
+                            <p class="mail-description"> Clove Embassy Tech Village, </p>
+                            <p class="mail-description"> Outer Ring Road, Devarabeesanahalli Village, </p>
+                            <p class="mail-description"> Bengaluru, 560103, </p>
+                            <p class="mail-description"> Karnataka, India </p>
+                            <p class="mail-description"> CIN : U51109KA2012PTC066107 </p>
+                            <p class="mail-description"> Telephone:
+
+                                <a href="">044-45614700</a>
+                                /
+                                <a href="">044-67415800</a>
+                            </p>
+                        </div>
+
+
+
+                    </div>
+
+                </div>
+                <div class="footer-last">
+                    <div class="footer-last1">
+                        <img src="images/b.svg" alt="" height="12" width="13">
+                        <a href="">Become a Seller</a>
+                    </div>
+                    <div class="footer-last1">
+                        <img src="images/a.svg" alt="" height="12" width="13">
+                        <a href="">Advertise</a>
+                    </div>
+                    <div class="footer-last1">
+                        <img src="images/g.svg" alt="" height="12" width="13">
+                        <a href="">Gift Cards</a>
+                    </div>
+                    <div class="footer-last1">
+                        <img src="images/h.svg" alt="" height="12" width="13">
+                        <a href="">Help Center</a>
+                    </div>
+                    <span>
+                        © 2007-2026 Flipkart.com
+                    </span>
+                    <img src="images/p.svg" alt="">
+
+                </div>
+
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>

@@ -1,0 +1,92 @@
+    
+    :root{
+    --activeBackground: #f5f8fe;
+    --spinnerStrokeColor: #03a9f4;
+    --headerBgColor: #2874f0;
+    --loaderBgColor: rgba(0, 0, 0, .02);
+    --emeraldGreen: #26a541;
+    --ratingEmptyColor: #ccc;
+    --ratingFullColor: #fbbc05;
+    --linkColor: #2874f0;
+    --white: #fff;
+    --liteGreen: #f7fff9;
+    --backgroundGrey: #f1f3f6;
+    --lighterGray: #fafafa;
+    --liteGrey: #f0f0f0;
+    --brderGrey: #e0e0e0;
+    --textGrey: #c2c2c2;
+    --warmGrey: #878787;
+    --mediumGrey: #717478;
+    --darkGray: #111112;
+    --albaster: #f9f9f9;
+    --liteBlack: #1f2939;
+    --blueBlack: #172337;
+    --JetBlack: #353535;
+    --textBlack: #212121;
+    --pitchBlack: #000;
+    --orange: #ffa700;
+    --reddishOrange: #ff5800;
+    --textError: #ff4343;
+    --textLink: #2874f0;
+    --green: #388e3c;
+    --loaderBlue: #4285f4;
+    --disabled: #e4e4e4;
+    --clearBlue: #2175ff;
+    --fadedBlue: #9baeca;
+    --paleBlue: #f5fafb;
+    --darker-grey: #a6a6a6;
+    --lightish-blue: #c9d7ee;
+    --circle-green: #26a541;
+    --offer-green: #008c00;
+    --black: #000;
+    --midnight-blue: #2a55e5;
+    --off-white: #f2f4f7;
+    --slate-grey: #9e9e9e;
+    --golden-yellow: #ffc200;
+    --fiesta-red: #ff6161;
+    --smoke-white: #f5f5f5;
+    --gray40: #666;
+    --dark-gray: #565656;
+    --alice-blue: #f0f5ff;
+    --light-blue: #f4f8ff;
+    --red: #f2575b;
+    --light-grey: #ddd;
+    --minutes-red: #ad004b;
+    --kilos-brown: #7d3407;
+    --kilos-dark-brown: #682600;
+    --minutes-dark-red: #91002e;
+}
+:root {
+    --font-regular: 400;
+    --font-medium: 500;
+    --font-bold: 600;
+    --font-size-regular: 14px;
+}
+:root {
+    --font-georgia: Georgia, Times, "Times New Roman", serif;
+    --font-arial: Arial, "Helvetica Neue", Helvetica, sans-serif;
+    --font-robotoBold: "RobotoBold", "Roboto-Bold", "Droid Sans", Helvetica, "Helvetica Neue", Arial, sans-serif;
+    --font-robotoLight: "RobotoLight", "Roboto-Light", "Droid Sans", "Helvetica Neue", Arial, Helvetica, sans-serif;
+    --font-roboto: "Roboto", "Droid Sans", "Helvetica Neue", Arial, Helvetica, sans-serif;
+    --font-robotoMedium: "Roboto-Medium", "Droid Sans", "HelveticaNeue-Medium", "Helvetica Neue Medium", Arial, "Lucida Grande", sans-serif;
+    --font-interSemiBold: inter_semi_bold, fallback-inter_semi_bold, Arial, sans-serif;
+    --font-inter: inter_regular, fallback-inter_regular, Arial, sans-serif;
+}
+:root {
+    --dropdown-border-radius: 12px;
+    --dropdown-border-radius-sm: 8px;
+    --dropdown-border-radius-xs: 4px;
+    --dropdown-spacing-xs: 4px;
+    --dropdown-spacing-sm: 8px;
+    --dropdown-spacing-md: 12px;
+    --dropdown-spacing-lg: 16px;
+    --dropdown-spacing-xl: 20px;
+    --marketplace-item-width: 280px;
+    --marketplace-item-height: 60px;
+    --marketplace-icon-size: 48px;
+    --radio-button-size: 20px;
+    --selected-gradient: linear-gradient(135deg, #d6efff, #fff);
+    --app-section-bg: var(--smoke-white);
+    --app-qr-bg: var(--white);
+    --app-qr-border: var(--brderGrey);
+}

@@ -1,0 +1,39 @@
+.container{
+    
+    border: 0px solid black;
+
+}
+.row{
+    
+    border: 0px solid red;
+
+}
+.col{
+    
+    border: 0px solid black;
+
+}
+body{
+    background-color: gray;
+}
+#header{
+background-color: orange;
+}
+#menu{
+    background-color: pink;
+}
+#menu li{
+
+background-attachment: fixed;
+display: inline-block;
+
+}
+#content{
+background-color: white;
+}
+#sidebar{
+background-color: skyblue;
+}
+#footer{
+background-color: orange;
+}
